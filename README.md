@@ -4,7 +4,7 @@ This project collects hand landmark data for three letters of BIM (Bahasa Isyara
 
 For the results and what I learned, see [docs/summary.md](docs/summary.md).
 
-**Demo video:** [link]
+**Demo video:** [Watch on Google Drive](https://drive.google.com/file/d/1Mr6xDurCLKN6ANcJ7MY9fI1SW0oTpjF_/view?usp=sharing)
 
 ## Install
 
