@@ -1,0 +1,27 @@
+# Python
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+
+# Editors
+.idea/
+.vscode/
+
+# System, temporary and backup files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+*.bak
+
+# Secrets
+.env
+
+# Large recordings (link to the demo video instead)
+*.mp4
+*.mov
+*.avi
+*.mkv
